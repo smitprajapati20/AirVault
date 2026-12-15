@@ -1,9 +1,20 @@
-<resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
-    <style name="Base.Theme.AirVault" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.AirVault" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/steel_700</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/safety_orange</item>
+        <item name="colorOnSecondary">@color/charcoal</item>
+        <item name="android:colorBackground">@color/concrete</item>
+        <item name="colorSurface">@color/white</item>
+        <item name="colorOnSurface">@color/charcoal</item>
+        <item name="android:statusBarColor">@color/steel_900</item>
+        <item name="shapeAppearanceSmallComponent">@style/Shape.Industrial</item>
+        <item name="shapeAppearanceMediumComponent">@style/Shape.Industrial</item>
     </style>
 
-    <style name="Theme.AirVault" parent="Base.Theme.AirVault" />
+    <style name="Shape.Industrial" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">2dp</item>
+    </style>
 </resources>

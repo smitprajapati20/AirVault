@@ -1,3 +1,4 @@
 <resources>
     <string name="app_name">AirVault</string>
+    <string name="check_backend">Check backend</string>
 </resources>
